@@ -1,0 +1,75 @@
+.navbar {
+  background: linear-gradient(135deg, #d63384 0%, #c71f6f 100%);
+  box-shadow: 0 2px 10px rgba(214, 51, 132, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.logo:hover {
+  color: #ffc0cb;
+  transform: scale(1.05);
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navLinks li a,
+.logoutButton {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.navLinks li a:hover,
+.logoutButton:hover {
+  background-color: rgba(255, 192, 203, 0.2);
+  color: #ffc0cb;
+}
+
+.navLinks li a.active {
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+  color: #d63384;
+  font-weight: bold;
+}
+
+.logoutButton {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.logoutButton:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}

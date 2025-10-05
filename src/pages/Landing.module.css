@@ -1,0 +1,167 @@
+.container {
+  min-height: calc(100vh - 70px);
+}
+
+.hero {
+  background: linear-gradient(135deg, #d63384 0%, #c71f6f 50%, #d63384 100%);
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "🌸";
+  position: absolute;
+  font-size: 200px;
+  opacity: 0.1;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+}
+
+.hero::after {
+  content: "🌺";
+  position: absolute;
+  font-size: 150px;
+  opacity: 0.1;
+  top: 30%;
+  right: 10%;
+}
+
+.heroContent {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  color: white;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  color: #ffc0cb;
+  margin-bottom: 40px;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryButton,
+.secondaryButton {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+  color: #d63384;
+  box-shadow: 0 4px 15px rgba(255, 192, 203, 0.4);
+}
+
+.primaryButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 192, 203, 0.5);
+}
+
+.secondaryButton {
+  background-color: transparent;
+  color: white;
+  border: 2px solid #ffc0cb;
+}
+
+.secondaryButton:hover {
+  background-color: #ffc0cb;
+  color: #d63384;
+  transform: translateY(-3px);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #fff5f7;
+}
+
+.featureCard {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(214, 51, 132, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid #ffc0cb;
+}
+
+.featureCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(214, 51, 132, 0.15);
+  border-top-color: #d63384;
+}
+
+.featureIcon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.featureCard h3 {
+  color: #d63384;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.featureCard p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.cta {
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cta h2 {
+  color: #d63384;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.ctaButton {
+  padding: 18px 50px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  background-color: #d63384;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(214, 51, 132, 0.3);
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(214, 51, 132, 0.4);
+  background-color: #c71f6f;
+}
